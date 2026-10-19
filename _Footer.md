@@ -1,0 +1,1 @@
+ToneSnap is MIT licensed · [Repository](https://github.com/nhutruong-struct/struct-tonesnap) · [Website](https://nhutruong-struct.github.io/struct-tonesnap/) · [Releases](https://github.com/nhutruong-struct/struct-tonesnap/releases) · [Discussions](https://github.com/nhutruong-struct/struct-tonesnap/discussions)
