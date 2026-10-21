@@ -12,12 +12,19 @@ There are none. The text goes only to the provider you choose, with sensitive va
 No. A local model was tried and removed (it needed a GPU and a multi-gigabyte download), so ToneSnap always
 uses a cloud provider.
 
-**Which languages can I select?**
-English (it is improved) and Vietnamese or mixed Vietnamese/English (it is translated into English). Other
-languages are not a goal. Explanations are in Vietnamese or English.
+**Which languages can I use?**
+The selection can be Vietnamese, English, Japanese or a mix. The versions are written in the target language you
+choose in the popup: Vietnamese (default), English or Japanese. Other languages are not a goal.
+
+**What is the difference between Translate and Rewrite?**
+Translate stays close to the original: the same meaning, structure and sentence order. Rewrite writes it again
+the way a native writer would, and may rephrase, reorder and fix mistakes. See [[Tones]].
+
+**Why are there no explanations or lists of mistakes any more?**
+They made every answer longer and slower, so since 1.1.0 each version is just the text.
 
 **Will it answer my question if I select one?**
-No. A selected question is rewritten, never answered.
+No. A selected question is translated or rewritten, never answered.
 
 **Is it on macOS?**
 Not yet; macOS support is planned ([issue #22](https://github.com/nhutruong-struct/struct-tonesnap/issues/22)).
@@ -27,8 +34,12 @@ The installers are not code-signed yet ([issue #25](https://github.com/nhutruong
 See [[Installation]].
 
 **How do I update?**
-Install the new version from the Releases page; there is no auto-update yet
-([issue #26](https://github.com/nhutruong-struct/struct-tonesnap/issues/26)).
+ToneSnap updates itself from the GitHub releases. Choose automatic or ask-first in **Settings → Updates**, or
+click **Check for Updates**. Version 1.0.0 had no updater, so install 1.1.0 or later by hand once. An `.msi`
+install always asks before updating. See [[Installation]].
+
+**Will updating erase my settings or keys?**
+No. They are stored outside the program folder and the installer does not touch them.
 
 **Why `Ctrl+Alt+E` and not `Ctrl+Alt+Space`?**
 Claude desktop's Quick Entry uses `Ctrl+Alt+Space`. You can choose any combination in Settings.

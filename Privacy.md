@@ -2,10 +2,13 @@ ToneSnap reads text from other apps, so it is strict about what leaves your PC.
 
 ## What is sent, and where
 
-- Only the **selection**, the **text around it** (or OCR text from the screen), the **app name**, the tones and
-  the explanation language, in one request to **the provider you chose**:
+- Only the **selection**, the **text around it** (or OCR text from the screen), the **app name**, the tones, the
+  target language and the mode, in one request to **the provider you chose**:
   `generativelanguage.googleapis.com` (Gemini), `api.groq.com` (Groq), `openrouter.ai` (OpenRouter) or
-  `api.anthropic.com` (Claude). No other host is ever contacted.
+  `api.anthropic.com` (Claude).
+- Besides the provider, ToneSnap contacts only **GitHub**, to check for and download updates
+  (`github.com` and its asset hosts). Those requests carry the app's version and platform, nothing else: never
+  your text, settings or keys. No other host is ever contacted.
 - **No telemetry**, no account, no ToneSnap server. User text is never logged or written to disk.
 - The current session is kept in memory only, until the next one replaces it.
 
@@ -27,8 +30,8 @@ before sending, and put back on your screen when the answer arrives:
 
 The popup shows how many values were masked. **Apply** and **Copy** always use the restored text.
 
-Turn on **Preview what will be sent** to see exactly what the request will contain (masked) and send it only
-when you press **Send** or `Enter`.
+Turn on **Preview what will be sent** to see exactly what the request will contain (masked), including the target
+language and mode, and send it only when you press **Send** or `Enter`.
 
 ## What is never read
 
@@ -52,7 +55,8 @@ recognized, masked text can be sent. Turn it off with **Context → Read the scr
 
 ## Your API key
 
-Stored only in Windows Credential Manager. See [[AI providers and API keys]].
+Stored only in Windows Credential Manager. See [[AI providers and API keys]]. The `.exe` uninstaller deletes the
+keys when you tick **Delete the application data**.
 
 ## Free tiers
 

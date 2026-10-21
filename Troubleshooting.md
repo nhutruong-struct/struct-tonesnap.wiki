@@ -28,6 +28,12 @@ The app did not expose a selection and the `Ctrl+C` fallback copied nothing. Mak
 selected (highlighted) and the app's window is in front, then trigger again. If it keeps happening in one app,
 please file an [app compatibility report](https://github.com/nhutruong-struct/struct-tonesnap/issues/new?template=app_compatibility.yml).
 
+## The versions are in the wrong language, or too free
+
+Every version is written in the **target language** shown in the popup's options bar, whatever language you
+selected. Switch it there (or set the default in **Settings → Language and tones**). If the wording drifts too
+far from your text, switch the mode from **Rewrite** to **Translate**.
+
 ## Apply did not replace my text
 
 - The app lost the selection when the popup opened. Select again, and use **Copy** then `Ctrl+V` as a workaround.
@@ -36,9 +42,17 @@ please file an [app compatibility report](https://github.com/nhutruong-struct/st
 
 ## The floating icon does not appear
 
-- The trigger mode must be **Icon**.
+- The trigger mode must be **Icon** (the default).
 - It only appears after a mouse selection, not in blocked apps, password fields or ToneSnap's own windows, and
   not when Windows reports that nothing is selected.
+
+## The update failed
+
+**Settings → Updates** shows what failed (checking, downloading or installing) and the error. A failed check is
+tried again after 30 minutes; a failed download or install after six hours. Check your internet connection, and
+on a corporate network allow `github.com`, `objects.githubusercontent.com` and `release-assets.githubusercontent.com`.
+You can always install the new version by hand from the
+[Releases page](https://github.com/nhutruong-struct/struct-tonesnap/releases); your settings and keys are kept.
 
 ## SmartScreen blocks the installer
 

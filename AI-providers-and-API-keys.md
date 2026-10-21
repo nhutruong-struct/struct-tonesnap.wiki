@@ -14,8 +14,10 @@ ToneSnap server and no local model.
 > products. ToneSnap masks sensitive values first (see [[Privacy]]), but if your text is confidential, use a paid
 > plan. Settings shows this warning next to the key field.
 
-Free-tier limits and model names change often, so the model is a free text field with suggestions for Gemini,
-Groq and OpenRouter. If a model stops working, pick another suggestion or check the provider's model list.
+Free-tier limits and model names change often, so for Gemini, Groq and OpenRouter the model is a combobox: type
+any model name, or pick one of the suggestions. If a model stops working, pick another suggestion or check the
+provider's model list. For Claude, choose Opus 5.5, Sonnet 5.5 or Haiku 4.5, and an effort level (not available
+for Haiku).
 
 Quality and speed of the free models on ToneSnap's prompt have **not been measured yet**
 ([issue #11](https://github.com/nhutruong-struct/struct-tonesnap/issues/11)).
@@ -24,20 +26,22 @@ Quality and speed of the free models on ToneSnap's prompt have **not been measur
 
 1. Open Settings (left-click the tray icon).
 2. Go to **AI connection** and choose the provider.
-3. Paste the key in the key field and click **Save Key**. The key is saved immediately, separately from
-   *Save Settings*.
+3. Click **Get Key** to open the provider's key page in your browser, then paste the key in the key field and
+   click **Save Key**. The key is saved immediately, separately from *Save Settings*.
 4. Click **Save Settings** if you also changed the provider or the model.
 
-Each provider has its own key, so you can switch providers without typing a key again. Saving an empty key
-deletes the stored one.
+Each provider has its own key, so you can switch providers without typing a key again. With a key stored, the
+field reads "Saved (enter a new key to replace it)"; click **Remove** to delete it.
 
 ## Where keys are stored
 
 Only in **Windows Credential Manager** (service `ToneSnap`), never in the settings file, logs or anything sent
-elsewhere. To see or remove them: **Control Panel → Credential Manager → Windows Credentials**.
+elsewhere. To see or remove them: **Control Panel → Credential Manager → Windows Credentials**. The `.exe`
+uninstaller removes them too when you tick **Delete the application data** (see [[Installation]]).
 
 ## Corporate networks
 
 Requests use the Windows TLS stack, so ToneSnap works behind TLS-inspecting proxies (Netskope, Zscaler…) when
-the company's root certificate is installed in Windows. The only hosts contacted are the chosen provider's:
-`generativelanguage.googleapis.com`, `api.groq.com`, `openrouter.ai` or `api.anthropic.com`.
+the company's root certificate is installed in Windows. The hosts contacted are the chosen provider's:
+`generativelanguage.googleapis.com`, `api.groq.com`, `openrouter.ai` or `api.anthropic.com`; and GitHub, for
+updates only: `github.com`, `objects.githubusercontent.com` and `release-assets.githubusercontent.com`.
